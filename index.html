@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ru">
+<!--Head including theme, icon and the main description-->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f2f1eb">
+    <meta name="description" content="KYPRA — цифровые продукты, веб-разработка, Telegram-автоматизация и мобильные приложения на Flutter. Компания зарегистрирована на Кипре.">
+    <title>KYPRA — Digital solutions from Cyprus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+<div class="site-shell"> <!--Includes temporary name of company, multilanguage, main navigation and etc-->
+    <header class="site-header" id="top">
+        <a class="brand" href="#top" aria-label="KYPRA — на главную">
+            <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="brand-name" data-company-name>KYPRA</span>
+            <span class="brand-divider"></span>
+            <span class="brand-subtitle">DIGITAL STUDIO</span>
+        </a>
+        <!--Main navigation-->
+        <nav class="desktop-nav" aria-label="Основная навигация">
+            <a href="#about" data-i18n="navAbout">О компании</a>
+            <a href="#projects" data-i18n="navProjects">Проекты</a>
+            <a href="#approach" data-i18n="navApproach">Подход</a>
+            <a href="#contact" data-i18n="navContact">Контакты</a>
+        </nav>
+        <!--Multilanguage function-->
+        <div class="header-actions">
+            <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">EN</button>
+            <a class="header-cta" href="#contact"><span data-i18n="headerCta">Связаться</span><span aria-hidden="true">↗</span></a>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!--Main part of site which includes the name of company, briefly description and background images with Cypriot aesthetic-->
+        <section class="hero" aria-labelledby="heroTitle">
+            <img class="hero-image" src="assets/images/limassol-skyline-cyprus.webp" alt="Панорама побережья Лимассола, Кипр" fetchpriority="high">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <p class="eyebrow hero-eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroEyebrow">CYPRUS · TECHNOLOGY · PEOPLE</span></p>
+                <h1 id="heroTitle" data-i18n="heroTitle">Создаём цифровое<br><em>с ясной целью.</em></h1>
+                <p class="hero-copy" data-i18n="heroCopy">Разрабатываем веб-продукты, автоматизацию и мобильные приложения, которые помогают людям и компаниям решать повседневные задачи.</p>
+                <div class="hero-actions">
+                    <a class="button button-light" href="#projects"><span data-i18n="heroButton1">Наши проекты</span><span class="button-arrow" aria-hidden="true">↗</span></a>
+                    <a class="text-link text-link-light" href="#about"><span data-i18n="heroButton2">Узнать о компании</span><span aria-hidden="true">↓</span></a>
+                </div>
+            </div>
+            <div class="hero-bottomline">
+                <span data-i18n="heroBottomLeft">НЕБОЛЬШАЯ КОМАНДА. БОЛЬШИЕ ИДЕИ.</span>
+                <span>34° 40' N &nbsp;·&nbsp; 33° 02' E</span>
+            </div>
+            <div class="hero-side-note"><span class="side-line"></span><span>MEDITERRANEAN<br>STATE OF MIND</span></div>
+        </section>
+        <!--About the company; what and how we create a solutions-->
+        <section class="intro section-pad" id="about">
+            <div class="section-kicker" data-reveal><span>01</span><span data-i18n="aboutKicker">О КОМПАНИИ</span></div>
+            <div class="intro-grid">
+                <div class="intro-heading" data-reveal>
+                    <h2 data-i18n="aboutTitle">Технологии должны<br>делать жизнь <em>проще.</em></h2>
+                </div>
+                <div class="intro-text" data-reveal>
+                    <p class="lead" data-i18n="aboutLead">Мы — технологическая компания, зарегистрированная на Кипре. Соединяем разработку, дизайн и разработку мобильных приложений, чтобы превращать идеи в работающие цифровые решения.</p>
+                    <p data-i18n="aboutBody">Наша цель — создавать понятные и надёжные инструменты для людей и бизнеса: от современных сайтов до автоматизированных процессов и мобильных приложений, которые решают реальные задачи.</p>
+                    <a class="underlined-link" href="#contact"><span data-i18n="aboutLink">Расскажите о своей идее</span><span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+            <div class="capabilities" data-reveal>
+                <div class="capability"><span class="capability-number">01</span><span class="capability-name" data-i18n="capability1">Веб-разработка</span><span class="capability-note" data-i18n="capabilityNote1">Сайты и цифровые продукты</span></div>
+                <div class="capability"><span class="capability-number">02</span><span class="capability-name" data-i18n="capability2">Автоматизация</span><span class="capability-note" data-i18n="capabilityNote2">Боты и интеграции</span></div>
+                <div class="capability"><span class="capability-number">03</span><span class="capability-name" data-i18n="capability3">Мобильные приложения</span><span class="capability-note" data-i18n="capabilityNote3">Приложения на Flutter</span></div>
+            </div>
+        </section>
+
+        <section class="projects section-pad" id="projects">
+            <div class="section-kicker" data-reveal><span>02</span><span data-i18n="projectsKicker">ИЗБРАННЫЕ ПРОЕКТЫ</span></div>
+            <div class="section-heading-row" data-reveal>
+                <h2 data-i18n="projectsTitle">Идеи, которые<br><em>становятся реальностью.</em></h2>
+                <p data-i18n="projectsIntro">Небольшая подборка направлений и продуктов, над которыми мы работаем.</p>
+            </div>
+
+            <div class="project-list">
+                <article class="project-card" data-reveal>
+                    <div class="project-index">01 <span>— WEB</span></div>
+                    <div class="project-main">
+                        <div class="project-title-row"><h3>Atomy</h3><span class="project-type" data-i18n="projectType1">Веб-сайт</span></div>
+                        <p data-i18n="project1Copy">Веб-проект с акцентом на ясную структуру, удобный пользовательский опыт и современный визуальный язык.</p>
+                        <div class="project-tags"><span>HTML / CSS</span><span>JavaScript</span><span>UI</span></div>
+                    </div>
+                    <div class="project-action-wrap">
+                        <a class="project-link" data-project-link="atomi" href="#" target="_blank" rel="noopener noreferrer" hidden><span data-i18n="githubLink">Открыть на GitHub</span><span aria-hidden="true">↗</span></a>
+
+                    </div>
+                </article>
+
+                <article class="project-card" data-reveal>
+                    <div class="project-index">02 <span>— AUTOMATION</span></div>
+                    <div class="project-main">
+                        <div class="project-title-row"><h3>Telegram Bot</h3><span class="project-type" data-i18n="projectType2">Автоматизация</span></div>
+                        <p data-i18n="project2Copy">Бот для общения с пользователями и автоматизации повторяющихся задач. Возможности проекта можно адаптировать под конкретный сценарий.</p>
+                        <div class="project-tags"><span>Python</span><span>Telegram API</span><span>Automation</span></div>
+                    </div>
+                    <div class="project-action-wrap">
+                        <a class="project-link" data-project-link="telegram" href="#" target="_blank" rel="noopener noreferrer" hidden><span data-i18n="githubLink">Открыть на GitHub</span><span aria-hidden="true">↗</span></a>
+                        <span class="project-placeholder" data-project-placeholder="telegram" data-i18n="githubSoon">GitHub · ссылка скоро появится</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-reveal>
+                    <div class="project-index">03 <span>— MOBILE APPS</span></div>
+                    <div class="project-main">
+                        <div class="project-title-row"><h3>Apps</h3><span class="project-type" data-i18n="projectType3">Flutter-приложения</span></div>
+                        <p data-i18n="project3Copy">Разработка мобильных приложений на Flutter для Android с удобным интерфейсом и практическими функциями.</p>
+                        <div class="project-tags"><span>Android Studio</span><span>Flutter</span></div>
+                    </div>
+                    <div class="project-action-wrap">
+                        <a class="project-link" data-project-link="apps" href="#" target="_blank" rel="noopener noreferrer" hidden><span data-i18n="githubLink">Открыть на GitHub</span><span aria-hidden="true">↗</span></a>
+                        <span class="project-placeholder" data-project-placeholder="apps" data-i18n="githubSoon">GitHub · ссылка скоро появится</span>
+                    </div>
+                </article>
+            </div>
+            <p class="projects-footnote" data-i18n="projectsFootnote">Ссылки на публичные репозитории GitHub будут добавлены по мере подготовки проектов к публикации.</p>
+        </section>
+        <!--Island section-->
+        <section class="island section-pad" aria-labelledby="islandTitle">
+            <div class="section-kicker" data-reveal><span>03</span><span data-i18n="islandKicker">НАШ ОСТРОВ</span></div>
+            <div class="island-heading" data-reveal>
+                <h2 id="islandTitle" data-i18n="islandTitle">Вдохновлены местом.<br><em>Открыты миру.</em></h2>
+                <p data-i18n="islandCopy">Кипр — точка, где встречаются культуры, идеи и новые возможности. Здесь находится наша отправная точка.</p>
+            </div>
+            <div class="city-grid">
+                <figure class="city-card" data-reveal>
+                    <img src="assets/images/nicosia-old-town.webp" alt="Городской пейзаж Никосии" loading="lazy">
+                    <figcaption><span>01 / CAPITAL</span><strong>Никосия</strong><small>NICOSIA</small></figcaption>
+                </figure>
+                <figure class="city-card" data-reveal>
+                    <img src="assets/images/limassol-skyline-cyprus.webp" alt="Побережье и панорама Лимассола" loading="lazy">
+                    <figcaption><span>02 / COAST</span><strong>Лимассол</strong><small>LIMASSOL</small></figcaption>
+                </figure>
+                <figure class="city-card" data-reveal>
+                    <img src="assets/images/larnaca-seafront.webp" alt="Набережная Финикудес в Ларнаке" loading="lazy">
+                    <figcaption><span>03 / MEDITERRANEAN</span><strong>Ларнака</strong><small>LARNACA</small></figcaption>
+                </figure>
+            </div>
+        </section>
+        <!--Approach section-->
+        <section class="approach section-pad" id="approach">
+            <div class="section-kicker" data-reveal><span>04</span><span data-i18n="approachKicker">КАК МЫ РАБОТАЕМ</span></div>
+            <div class="approach-grid">
+                <h2 data-reveal data-i18n="approachTitle">Меньше сложностей.<br><em>Больше смысла.</em></h2>
+                <div class="approach-steps">
+                    <div class="approach-step" data-reveal><span>01</span><div><h3 data-i18n="step1Title">Понимаем задачу</h3><p data-i18n="step1Copy">Изучаем цель, аудиторию и контекст — прежде чем выбирать инструменты.</p></div></div>
+                    <div class="approach-step" data-reveal><span>02</span><div><h3 data-i18n="step2Title">Проектируем решение</h3><p data-i18n="step2Copy">Находим баланс между удобством, технической реализацией и масштабируемостью.</p></div></div>
+                    <div class="approach-step" data-reveal><span>03</span><div><h3 data-i18n="step3Title">Создаём и развиваем</h3><p data-i18n="step3Copy">Запускаем рабочий продукт и улучшаем его на основе обратной связи.</p></div></div>
+                </div>
+            </div>
+        </section>
+        <!--Contacts-->
+        <section class="contact section-pad" id="contact">
+            <div class="contact-panel" data-reveal>
+                <div class="contact-topline"><span data-i18n="contactKicker">05 / СЛЕДУЮЩИЙ ШАГ</span><span>CYPRUS · WORLDWIDE</span></div>
+                <div class="contact-content">
+                    <h2 data-i18n="contactTitle">Есть идея?<br><em>Давайте обсудим.</em></h2>
+                    <p data-i18n="contactCopy">Расскажите, что хотите создать. Мы открыты к новым проектам, партнёрствам и интересным задачам.</p>
+                    <a class="contact-button" data-email-link href="#" hidden><span data-i18n="contactButton">Написать нам</span><span aria-hidden="true">↗</span></a>
+                    <span class="contact-placeholder" data-i18n="contactPlaceholder">Корпоративная почта будет добавлена перед запуском сайта.</span>
+                </div>
+                <div class="contact-watermark" aria-hidden="true">K</div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-main">
+            <a class="brand footer-brand" href="#top">
+                <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="brand-name" data-company-name>KYPRA</span>
+            </a>
+            <p data-i18n="footerLine">Цифровые решения с Кипра — для людей и бизнеса по всему миру.</p>
+            <a class="back-top" href="#top"><span data-i18n="backTop">Наверх</span><span aria-hidden="true">↑</span></a>
+        </div>
+        <div class="footer-bottom">
+            <span>© <span id="currentYear">2026</span> <span data-company-name>KYPRA</span>. <span data-i18n="rights">Все права защищены.</span></span>
+            <span class="legal-note" data-i18n="legalNote">Компания зарегистрирована на Кипре · Регистрационные данные будут добавлены позднее</span>
+        </div>
+        <div class="photo-credits">
+            <!--The sources of photos which provided in site-->
+            <span data-i18n="photoCredits">Фото: Никосия — CAPTAIN RAJU (CC BY-SA 4.0); Лимассол — Στέφανος Νικολάου (CC BY-SA 4.0); Ларнака — A. Savin (Free Art License).</span>
+            <a href="https://commons.wikimedia.org/wiki/File:City_of_Nicosia,Cyprus_in_2020.02.jpg" target="_blank" rel="noopener noreferrer">Nicosia</a>
+            <a href="https://commons.wikimedia.org/wiki/File:Limassol_Skyline.jpg" target="_blank" rel="noopener noreferrer">Limassol</a>
+            <a href="https://commons.wikimedia.org/wiki/File:Larnaca_01-2017_img27_Finikoudes.jpg" target="_blank" rel="noopener noreferrer">Larnaca</a>
+        </div>
+    </footer>
+</div>
+</body>
+</html>
